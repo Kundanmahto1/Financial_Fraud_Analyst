@@ -1,0 +1,109 @@
+{
+  "primary_metric": "AUC-PR",
+  "dataset_type": "paysim",
+  "split_method": "time",
+  "sampling": "none",
+  "feature_schema_hash": "cd5bcb0510b4882660734029b658e5bbc346ba5d382ffc43d88c5224968c9a9a",
+  "training_completed_at": "2026-05-03T00:08:50.073210+00:00",
+  "selected_model": "HistGradientBoosting",
+  "calibration_applied": true,
+  "cross_validation": null,
+  "autoencoder": null,
+  "meta_learner_trained": false,
+  "selected_models": [
+    "HistGradientBoosting",
+    "Torch autoencoder (if trained)",
+    "Sequence track (heuristic + meta)",
+    "Feature-interaction track"
+  ],
+  "threshold": 0.97115,
+  "benchmark": [
+    {
+      "model": "HistGradientBoosting",
+      "auc_pr": 1.0,
+      "auc_roc": 1.0,
+      "f1": 1.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "threshold": 0.9975,
+      "best_threshold_metrics": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "model": "LightGBM",
+      "auc_pr": 1.0,
+      "auc_roc": 1.0,
+      "f1": 1.0,
+      "recall": 1.0,
+      "precision": 1.0,
+      "threshold": 0.99868,
+      "best_threshold_metrics": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0
+      }
+    },
+    {
+      "model": "XGBoost",
+      "auc_pr": 0.9903,
+      "auc_roc": 1.0,
+      "f1": 0.9533,
+      "recall": 0.9337,
+      "precision": 0.9738,
+      "threshold": 0.99847,
+      "best_threshold_metrics": {
+        "precision": 0.9738,
+        "recall": 0.9337,
+        "f1": 0.9533
+      }
+    },
+    {
+      "model": "SGD Classifier",
+      "auc_pr": 0.5542,
+      "auc_roc": 0.9955,
+      "f1": 0.5477,
+      "recall": 0.4319,
+      "precision": 0.7484,
+      "threshold": 0.99983,
+      "best_threshold_metrics": {
+        "precision": 0.7484,
+        "recall": 0.4319,
+        "f1": 0.5477
+      }
+    },
+    {
+      "model": "Logistic Regression",
+      "auc_pr": 0.528,
+      "auc_roc": 0.9958,
+      "f1": 0.536,
+      "recall": 0.4265,
+      "precision": 0.7212,
+      "threshold": 0.99999,
+      "best_threshold_metrics": {
+        "precision": 0.7212,
+        "recall": 0.4265,
+        "f1": 0.536
+      }
+    }
+  ],
+  "selected_result": {
+    "model": "Selected Model (calibrated)",
+    "auc_pr": 1.0,
+    "auc_roc": 1.0,
+    "f1": 1.0,
+    "recall": 1.0,
+    "precision": 1.0,
+    "threshold": 0.97115
+  },
+  "dataset_profile": {
+    "rows": 5090096,
+    "fraud_rows": 3959,
+    "fraud_rate": 0.000778,
+    "duration_seconds": 354.0,
+    "amount_mean": 181354.1419,
+    "amount_std": 640232.241
+  }
+}
