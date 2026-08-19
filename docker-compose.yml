@@ -42,7 +42,7 @@ services:
       - api
 
   kafka:
-    image: bitnami/kafka:3.7
+    image: soldevelo/kafka:3.7
     profiles:
       - streaming
     environment:
